@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<RunSettings>
-  <RunConfiguration>
-    <!-- directory where logs/trx files are created -->
-    <ResultsDirectory>TestResults\Custom</ResultsDirectory>
-    <!-- file name inside the ResultsDirectory -->
-    <ResultsFileName>PlaywrightTests_$(Date:yyyyMMdd_HHmmss).trx</ResultsFileName>
-  </RunConfiguration>
-</RunSettings>
