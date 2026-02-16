@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("UiAutomation")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+67f3a767feae31c9e8d1030efd471f2b857034c3")]
 [assembly: System.Reflection.AssemblyProductAttribute("UiAutomation")]
 [assembly: System.Reflection.AssemblyTitleAttribute("UiAutomation")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
