@@ -16,3 +16,14 @@ test('get started link', async ({ page }) => {
   // Expects page to have a heading with the name of Installation.
   await expect(page.getByRole('heading', { name: 'Installation' })).toBeVisible();
 });
+test.describe('Navigation', () => {
+  test('should navigate to the correct page', async ({ page }) => {
+    await page.goto('https://playwright.dev/');
+    await page.click('text=Get started');
+    await expect(page).toHaveURL('https://playwright.dev/docs/intro');
+  });
+});
+test ('Main navigation should have correct links', async ({ page }) => {
+  //assertions use the Expect API
+  await expect(page).toHaveURL('https://playwright.dev/');
+});

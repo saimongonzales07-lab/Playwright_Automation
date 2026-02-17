@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+"test": "cucumber-js --require-module ts-node/register --require features/**/*.ts --require support/**/*.ts --format html:reports/report.html"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/saimongonzales07-lab/Playwright_Training.git"
@@ -17,14 +19,19 @@
   },
   "homepage": "https://github.com/saimongonzales07-lab/Playwright_Training#readme",
   "devDependencies": {
+    "@cucumber/cucumber": "^12.6.0",
+    "@cucumber/html-formatter": "^23.0.0",
     "@playwright/test": "^1.58.2",
-    "@types/node": "^25.2.3"
+    "@types/node": "^25.2.3",
+    "multiple-cucumber-html-reporter": "^3.10.0",
+    "playwright": "^1.58.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
   },
   "directories": {
     "test": "tests"
   },
   "dependencies": {
-    "playwright": "^1.58.2",
     "playwright-core": "^1.58.2",
     "undici-types": "^7.16.0"
   }
