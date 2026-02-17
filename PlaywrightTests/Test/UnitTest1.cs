@@ -2,7 +2,6 @@ using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 using Microsoft.Playwright;
 using Microsoft.Playwright.MSTest;
-using Microsoft.VisualStudio.TestTools.UnitTesting;
 
 namespace PlaywrightTests;
 
@@ -32,8 +31,8 @@ public class ExampleTest : PageTest
     [TestInitialize]
     public async Task TestInitialize()
     {
-        await Page.GotoAsync("https://playwright.dev/dotnet/");
-
-        await Expect(Page.Locator("h1")).ToHaveTextAsync(new Regex("Playwright enables reliable end-to-end testing for modern web apps."));
+       await Page.GotoAsync("https://playwright.dev");
+       await Expect(Page.Locator("h1")).ToHaveTextAsync(new Regex("Playwright enables reliable end-to-end testing for modern web apps."));
+       await Expect(Page.GetByRole(AriaRole.Link, new() { Name = "Get started" })).ToBeVisibleAsync();
     }
 }
